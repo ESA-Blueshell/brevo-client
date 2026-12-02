@@ -116,6 +116,37 @@
         },
         "description": "process id created"
       },
+      "customRoleError": {
+        "content": {
+          "application/json": {
+            "schema": {
+              "properties": {
+                "code": {
+                  "description": "Error code.",
+                  "example": "forbidden",
+                  "type": "string"
+                },
+                "message": {
+                  "description": "Readable message associated to the failure.",
+                  "example": "custom roles are only available for enterprise sub-accounts",
+                  "type": "string"
+                },
+                "role_id": {
+                  "description": "Existing role with the same permissions (`role_duplicate_privileges` only).",
+                  "example": "6650f2a1c2b3d4e5f6a7b8c9",
+                  "type": "string"
+                }
+              },
+              "required": [
+                "code",
+                "message"
+              ],
+              "type": "object"
+            }
+          }
+        },
+        "description": "Error"
+      },
       "errorModel": {
         "content": {
           "application/json": {
