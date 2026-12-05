@@ -374,7 +374,7 @@ export type PostSendFailed = {
 
 export type SendTestEmail = {
     /**
-     * List of the email addresses of the recipients whom you wish to send the test mail. _If left empty, the test mail will be sent to your entire test list. You can not send more than 50 test emails per day_.
+     * List of the email addresses of the recipients whom you wish to send the test mail. _If left empty, the test mail will be sent to your entire test list. Per-request and daily limits apply, see the endpoint description_.
      *
      */
     emailTo?: Array<string>;
