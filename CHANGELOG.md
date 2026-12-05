@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.3](https://github.com/ESA-Blueshell/brevo-client/compare/v1.3.2...v1.3.3) (2026-12-05)
+
+
+### Bug Fixes
+
+* **spec:** refresh Brevo client from upstream spec ([#73](https://github.com/ESA-Blueshell/brevo-client/issues/73)) ([843671c](https://github.com/ESA-Blueshell/brevo-client/commit/843671c055a8cd3ec7ac97d0ef7479ec26391108))
+
 ## [1.3.2](https://github.com/ESA-Blueshell/brevo-client/compare/v1.3.1...v1.3.2) (2026-12-02)
 
 
