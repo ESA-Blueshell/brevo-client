@@ -132,7 +132,7 @@
                   "type": "string"
                 },
                 "role_id": {
-                  "description": "Existing role with the same permissions (`role_duplicate_privileges` only).",
+                  "description": "Existing role with the same permissions (`role_duplicate_privileges` only). Send it as `role_id` to assign that role instead.",
                   "example": "6650f2a1c2b3d4e5f6a7b8c9",
                   "type": "string"
                 }
